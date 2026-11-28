@@ -14,4 +14,3 @@ Developed a full-stack web application to manage campus complaints through separ
 - Implemented file attachments, notifications, pagination, and complaint filtering.
 - Added validation and global exception handling for reliable API responses.
 
-**GitHub:** github.com/yourusername/CampusConnect
